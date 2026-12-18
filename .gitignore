@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+FactBit.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+data/
+out/
+model/
