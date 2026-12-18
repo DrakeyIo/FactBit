@@ -2,7 +2,7 @@
   <img src="static/factbit-wordmark.png" alt="FactBit" width="300">
 </p>
 
-<h1 align="center">AI-assisted news claim checking</h1>
+<h1 align="center">AI-assisted news claim checker using Gemini, Bing News RSS, and local OCR</h1>
 
 FactBit checks a claim against related news coverage and returns a **FAKE**,
 **REAL**, **MIXED**, or **UNVERIFIED** assessment with a short explanation and
